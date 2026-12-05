@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo Sign In Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+  <div class="login-card">
+
+    <header class="header">
+      <img src="logo.png" class="demo-logo" alt="Logo">
+      <div class="heading">
+ <center> IAF </center>
+        AGNIVEERVAYU<br>
+  <span>INTAKE 02/2027</span>
+</div>
+    </header>
+
+    <main class="content">
+      <h1>Sign In</h1>
+
+      <form id="loginForm">
+        <label>USER ID (Email ID): <span>*</span></label>
+        <input type="email" id="email"
+        placeholder="Enter User ID (Email ID)" required>
+
+        <label>PASSWORD: <span>*</span></label>
+        <div class="password-box">
+          <input type="password" id="password"
+          placeholder="Enter Password" required>
+          <button type="button" id="togglePassword">
+  <svg viewBox="0 0 24 24" width="25" height="25"
+       fill="none" stroke="currentColor"
+       stroke-width="2" stroke-linecap="round"
+       stroke-linejoin="round">
+    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/>
+    <circle cx="12" cy="12" r="3"/>
+  </svg>
+</button>
+        </div>
+
+        <div class="captcha-box">
+          <div class="captcha-image">
+            <canvas id="captchaCanvas" width="300" height="75"></canvas>
+            <button type="button" id="refreshCaptcha">↻</button>
+          </div>
+          <input id="captchaInput"
+          placeholder="Type numbers as shown in image" required>
+        </div>
+
+        <p id="message"></p>
+
+        <button class="primary-btn" type="submit">Sign In</button>
+      </form>
+
+      <a href="#" class="forgot">Forgot Password ?</a>
+      <button class="signup-btn" type="button">Sign Up</button>
+
+      <p class="note">
+        Note: It is advised to check your SPAM folder along with your INBOX for one time registration password.
+      </p>
+    </main>
+  </div>
+
+  <footer>Version 15.03.01</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
