@@ -1,0 +1,495 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo Applicant Result</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #e2e2e2;
+    color: #626262;
+}
+
+.demo-notice {
+    background: #fff3cd;
+    color: #664d03;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.nav-bar {
+    background: #080b22;
+    padding: 15px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 5px;
+}
+
+.nav-bar button {
+    background: white;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.result-content {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    background: #eaf2f8;
+}
+
+.result-header {
+    height: 110px;
+    background: #080b22;
+    position: relative;
+    color: white;
+}
+
+.result-label {
+    position: absolute;
+    top: 45px;
+    left: 20px;
+    font-size: 16px;
+}
+
+.menu-button {
+    position: absolute;
+    right: 14px;
+    top: 10px;
+    background: white;
+    color: #555;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 40px;
+    height: 30px;
+    font-size: 20px;
+}
+
+.demo-heading {
+    text-align: center;
+    padding: 12px;
+    font-size: 16px;
+    color: #245b78;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background: #eaf2f8;
+}
+
+td, th {
+    border: 1px solid #222;
+    padding: 8px 3px;
+    text-align: center;
+    overflow-wrap: anywhere;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+th {
+    font-weight: bold;
+}
+
+.candidate-table td:nth-child(odd) {
+    font-weight: bold;
+    text-align: left;
+}
+
+.blank-box {
+    height: 30px;
+    border: 1px solid #222;
+    background: #eaf2f8;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.marks-table {
+    min-width: 480px;
+}
+
+.version {
+    background: #e2e2e2;
+    text-align: center;
+    padding: 8px;
+    color: #777;
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+    td, th {
+        font-size: 12px;
+        padding: 7px 3px;
+    }
+
+    .nav-bar button {
+        font-size: 12px;
+    }
+
+    .result-content {
+        width: 90%;
+    }
+}
+.profile {
+    min-height: 150px;
+    background: #eaf2f8;
+    border: 1px solid #222;
+    padding: 10px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.profile-photo {
+    width: 100px;
+    height: 100px;
+    border: 2px solid #222;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+.demo-heading {
+    border: 1px solid #111;
+  }
+  .page-heading {
+    background: #f5f5f5;
+    color: #333;
+    padding: 9px 10px;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.page-heading + .blank-box {
+    height: 40px;
+  }
+.marks-table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: visible;
+}
+
+.marks-table td,
+.marks-table th {
+    padding: 5px 1px;
+    font-size: 10px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    white-space: normal;
+  }
+.top-banner {
+    width: 100%;
+    height: 65px;
+    background: #c5e5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.top-logo {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+  }
+  .profile-photo {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border: 0.5px solid black;
+  }
+.profile {
+    padding-top: 10px !important;
+    padding-bottom: 15px !important;
+}
+
+.profile-photo {
+    margin-top: 13px;
+    margin-bottom: 30px;
+    }
+.photo-container {
+    width: 100%;
+    min-height: 150px;
+    background: #eaf2f8;
+    border-left: 1px solid black !important;
+    border-right: 1px solid black !important;
+    padding: 10px 0 20px;
+    box-sizing: border-box;
+  }
+
+  .profile-photo {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    background: white;
+    border: 2px solid black;
+  }
+.profile-photo {
+    width: 100px !important;
+    height: auto !important;
+    object-fit: contain;
+    padding: 0 !important;
+    display: block;
+  }
+.profile-photo {
+    border: 1px solid black !important;
+  }
+  .desktop-sidebar {
+    display: none;
+}
+
+@media screen and (min-width: 768px) {
+
+    .desktop-sidebar {
+        display: block;
+        width: 200px;
+        min-height: 100vh;
+        background: #080b22;
+        color: white;
+        float: left;
+        padding: 12px;
+    }
+
+    .desktop-sidebar div {
+        padding: 12px;
+        margin-bottom: 10px;
+        background: #e2e2e2;
+        color: #222;
+        border-radius: 4px;
+    }
+
+    .result-content {
+        width: calc(100% - 200px);
+        max-width: none;
+        margin-left: 200px;
+    }
+
+    .result-header {
+        display: none;
+    }
+  }
+.desktop-brand {
+    display: none;
+}
+
+@media screen and (min-width: 768px) {
+
+    .nav-bar {
+        align-items: center;
+    }
+
+    .desktop-brand {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-right: auto;
+        color: white;
+        font-size: 16px;
+        font-weight: normal;
+    }
+
+    .desktop-brand img {
+        width: 30px;
+        height: 30px;
+        object-fit: contain;
+    }
+}
+  .desktop-sidebar div:last-child {
+    background: transparent !important;
+    color: white !important;
+    border: none !important;
+    font-weight: normal;
+  }
+</style>
+</head>
+
+<body>
+<div class="top-banner">
+    <img src="logo.png"
+         class="top-logo"
+         alt="Demo Logo">
+</div>
+
+<div class="nav-bar">
+<div class="desktop-brand">
+    <img src="iaf.png" alt="Demo Logo">
+    <span>INDIAN AIR FORCE</span>
+</div>
+    <button type="button">
+        <i class="fa fa-pencil-square-o"></i>
+        GO TO APPLICATION
+    </button>
+
+    <button type="button"
+        onclick="location.href='index.html'">
+        <i class="fa fa-sign-out"></i>
+        LOGOUT
+    </button>
+
+</div>
+<aside class="desktop-sidebar">
+  
+    <div>APPLICANT DETAILS</div>
+    <div>HELPDESK</div>
+    <div>VIEW RESULT</div>
+</aside>
+<main class="result-content">
+
+    <div class="result-header">
+        <button class="menu-button">☰</button>
+        <div class="result-label">
+            VIEW RESULT
+        </div>
+    </div>
+
+  <div class="page-heading">View Result</div>
+<div class="blank-box"></div>
+
+<div class="photo-container">
+    <img src="7.jpg"
+         class="profile-photo"
+         alt="Sample candidate photo">
+</div>
+    <div class="demo-heading">
+        Agniveervayu Intake 02/2027 Result
+    </div>
+
+    <table class="candidate-table">
+
+        <colgroup>
+            <col style="width:24%">
+            <col style="width:32%">
+            <col style="width:24%">
+            <col style="width:20%">
+        </colgroup>
+
+        <tr>
+            <td>Candidate's Name</td>
+            <td>NAVEEN JUREL</td>
+            <td>Application Reg No.</td>
+            <td>AV02270266047</td>
+        </tr>
+
+        <tr>
+            <td>Hall Ticket Number</td>
+            <td>DUP0227193030086</td>
+            <td>Gender</td>
+            <td>Male</td>
+        </tr>
+
+        <tr>
+            <td>Stream Applied For</td>
+            <td>Other than Science Subjects</td>
+            <td>Domicile State</td>
+            <td>Uttar Pradesh</td>
+        </tr>
+
+    </table>
+
+    <div class="blank-box"></div>
+
+    <div class="table-wrapper">
+
+    <table class="marks-table">
+
+        <colgroup>
+            <col style="width:17%">
+            <col style="width:10%">
+            <col style="width:12%">
+            <col style="width:7%">
+            <col style="width:9%">
+            <col style="width:12%">
+            <col style="width:17%">
+            <col style="width:7%">
+            <col style="width:9%">
+        </colgroup>
+
+        <tr>
+            <th>Stream</th>
+            <th>Subject</th>
+            <th>Minimum Criteria</th>
+            <th>Max</th>
+            <th>Obtained Marks</th>
+            <th>Normalised Marks</th>
+            <th>Result</th>
+            <th colspan="2">Cut Off Marks</th>
+        </tr>
+
+        <tr>
+            <td rowspan="3">
+                Other than Science Subjects
+            </td>
+
+            <td>English</td>
+            <td>5.0</td>
+            <td>20.0</td>
+            <td>15.24</td>
+            <td>18.56669</td>
+
+            <td rowspan="3">
+                NOT SHORTLISTED FOR PHASE-II
+            </td>
+
+            <td>State</td>
+            <td>41.94783</td>
+        </tr>
+
+        <tr>
+            <td>Raga</td>
+            <td>7.5</td>
+            <td>30.0</td>
+            <td>19.02</td>
+            <td>20.39729</td>
+            <td>Zone</td>
+            <td>NA</td>
+        </tr>
+
+        <tr>
+            <td>Total Marks</td>
+            <td>-</td>
+            <td>50.0</td>
+            <td>34.26</td>
+            <td>38.96398</td>
+            <td>All India</td>
+            <td>NA</td>
+        </tr>
+
+    </table>
+
+    </div>
+
+    <div class="blank-box"></div>
+    <div class="blank-box"></div>
+
+</main>
+
+<div class="version">
+    Version 15.03.01
+</div>
+
+</body>
+</html>
